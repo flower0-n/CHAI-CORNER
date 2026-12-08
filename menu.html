@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Sunrise Chai Corner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">Sunrise Chai Corner</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Our menu</h2>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="chai">Chai</button>
+        <button class="filter-btn" data-filter="coffee">Coffee</button>
+        <button class="filter-btn" data-filter="snacks">Snacks</button>
+        <button class="filter-btn" data-filter="bulk">Bulk</button>
+      </div>
+
+      <ul class="menu-list">
+        <li class="menu-item" data-category="chai">
+          <span>Masala chai</span>
+          <span class="price">₹15</span>
+          <button class="add-btn" data-name="Masala chai" data-price="15">
+            Add
+          </button>
+        </li>
+        <li class="menu-item" data-category="chai">
+          <span>Ginger chai</span>
+          <span class="price">₹15</span>
+          <button class="add-btn" data-name="Ginger chai" data-price="15">
+            Add
+          </button>
+        </li>
+        <li class="menu-item" data-category="coffee">
+          <span>Filter coffee</span>
+          <span class="price">₹20</span>
+          <button class="add-btn" data-name="Filter coffee" data-price="20">
+            Add
+          </button>
+        </li>
+        <li class="menu-item" data-category="snacks">
+          <span>Samosa (1 piece)</span>
+          <span class="price">₹12</span>
+          <button class="add-btn" data-name="Samosa" data-price="12">
+            Add
+          </button>
+        </li>
+        <li class="menu-item" data-category="snacks">
+          <span>Bun maska</span>
+          <span class="price">₹25</span>
+          <button class="add-btn" data-name="Bun maska" data-price="25">
+            Add
+          </button>
+        </li>
+        <li class="menu-item" data-category="bulk">
+          <span>Bulk chai (10 cups)</span>
+          <span class="price">₹120</span>
+          <button
+            class="add-btn"
+            data-name="Bulk chai (10 cups)"
+            data-price="120"
+          >
+            Add
+          </button>
+        </li>
+      </ul>
+
+      <div class="order-box">
+        <p>
+          <strong>Your order:</strong>
+          <span id="order-summary">Nothing yet</span>
+        </p>
+        <p><strong>Total:</strong> ₹<span id="order-total">0</span></p>
+        <button id="clear-order" class="button secondary">Clear order</button>
+        <p class="note">
+          This is a practice order. To place a real bulk order, use the contact
+          page.
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sunrise Chai Corner (fictional sample website)</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

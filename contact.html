@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Sunrise Chai Corner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">Sunrise Chai Corner</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <h2>Contact us</h2>
+      <p><strong>Phone:</strong> 98765 43210 (sample number)</p>
+      <p>
+        <strong>Address:</strong> Shop 4, Main Road, Sample Village (fictional)
+      </p>
+      <p><strong>Hours:</strong> 7 AM to 10 PM, daily</p>
+
+      <h3>Bulk order enquiry</h3>
+      <p>Bulk chai is ₹12 per cup. The minimum order is 10 cups.</p>
+
+      <form id="enquiry-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" required />
+
+        <label for="phone">Phone number (10 digits)</label>
+        <input type="tel" id="phone" required />
+
+        <label for="quantity">How many cups?</label>
+        <input type="number" id="quantity" min="10" required />
+        <p id="estimated-total"></p>
+
+        <label for="message">Anything else we should know?</label>
+        <textarea id="message" rows="4"></textarea>
+
+        <button type="submit" class="button">Send enquiry</button>
+      </form>
+      <p id="form-result"></p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sunrise Chai Corner (fictional sample website)</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

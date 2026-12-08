@@ -1,0 +1,305 @@
+/* ---------- Colour palette (colour theory) ----------
+   Base: warm chai brown and cream (analogous warm tones)
+   Accent: teal, the complement of orange-brown (high contrast)
+   Neutrals: sandy tints and muted brown for text and borders
+   Change colours here and the whole site updates. */
+:root {
+  --cream: #fbf4ea;
+  --sand: #f1e0c5;
+  --sand-light: #fdf1e1;
+  --chai-brown: #5a3a22;
+  --chai-brown-dark: #3f2615;
+  --text: #3b2a1a;
+  --muted: #7a6a5a;
+  --amber: #d98a2b;
+  --amber-light: #f6c98b;
+  --teal: #1f6f6b;
+  --teal-dark: #17504d;
+  --teal-tint: #d3ece9;
+  --rust-tint: #f6dcd3;
+  --rust: #8a3320;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  background: var(--chai-brown);
+  color: var(--white);
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+nav a {
+  color: var(--amber-light);
+  text-decoration: none;
+  margin-left: 14px;
+}
+
+nav a:hover {
+  color: var(--white);
+  text-decoration: underline;
+}
+
+/* ---------- Layout ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+h2,
+h3 {
+  color: var(--chai-brown);
+}
+
+.hero {
+  text-align: center;
+  padding: 30px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  border-top: 1px solid var(--sand);
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  background: var(--teal);
+  color: var(--white);
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: inherit;
+  transition:
+    background 0.2s ease,
+    transform 0.1s ease;
+}
+
+.button:hover {
+  background: var(--teal-dark);
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button.secondary {
+  background: var(--muted);
+}
+
+.button.secondary:hover {
+  background: var(--chai-brown);
+}
+
+/* ---------- Home page cards ---------- */
+.info-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.card {
+  flex: 1 1 200px;
+  background: var(--white);
+  border-left: 5px solid var(--amber);
+  padding: 16px;
+  border-radius: 6px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(90, 58, 34, 0.15);
+}
+
+.open-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.open-badge.open {
+  background: var(--teal-tint);
+  color: var(--teal-dark);
+}
+
+.open-badge.closed {
+  background: var(--rust-tint);
+  color: var(--rust);
+}
+
+.testimonial {
+  margin-top: 30px;
+  background: var(--white);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  border-top: 4px solid var(--teal);
+}
+
+.testimonial blockquote {
+  margin: 12px 0;
+  font-style: italic;
+}
+
+.testimonial footer {
+  color: var(--muted);
+  font-style: normal;
+  border-top: none;
+}
+
+/* ---------- Menu page ---------- */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.filter-btn {
+  background: var(--white);
+  color: var(--teal-dark);
+  border: 2px solid var(--teal);
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: inherit;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: var(--teal-tint);
+}
+
+.filter-btn.active {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px dashed var(--amber);
+  padding: 10px 0;
+  transition: background 0.2s ease;
+}
+
+.menu-list li:hover {
+  background: var(--sand-light);
+}
+
+.menu-list .price {
+  margin-left: auto;
+  font-weight: bold;
+  color: var(--chai-brown);
+}
+
+.add-btn {
+  background: var(--chai-brown);
+  color: var(--white);
+  border: none;
+  padding: 4px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s ease;
+}
+
+.add-btn:hover {
+  background: var(--chai-brown-dark);
+}
+
+.note {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.order-box {
+  margin-top: 24px;
+  background: var(--white);
+  border: 2px dashed var(--teal);
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* ---------- Contact form ---------- */
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: var(--chai-brown);
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid var(--amber);
+  border-radius: 4px;
+  font-family: inherit;
+  background: var(--white);
+  color: var(--text);
+}
+
+form input:focus,
+form textarea:focus {
+  outline: 2px solid var(--teal);
+  border-color: var(--teal);
+}
+
+form button {
+  margin-top: 16px;
+}
+
+/* ---------- Phone layout ---------- */
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 0 8px;
+  }
+}
